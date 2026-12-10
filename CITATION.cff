@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you refer to this work, please cite the technical report as below."
+title: "ADS and ADE: localized similarity control and signature-based regional regeneration for AI-assisted vehicle design"
+type: software
+authors:
+  - family-names: Angelelli
+    given-names: Davide
+    affiliation: Angelelli Automobili
+    # orcid: "https://orcid.org/0000-0000-0000-0000"
+doi: 10.5281/zenodo.25064469
+version: "1.0"
+date-released: "2026-12-10"
+license: CC-BY-NC-ND-4.0
+keywords:
+  - generative design
+  - automotive design
+  - localized similarity
+  - diffusion-based editing
+  - design provenance
+  - incremental computation
+preferred-citation:
+  type: report
+  title: "Localized Similarity Control and Signature-Based Regional Regeneration for AI-Assisted Vehicle Design: Angelelli Design Studio (ADS) and Angelelli Design Engine (ADE)"
+  authors:
+    - family-names: Angelelli
+      given-names: Davide
+      affiliation: Angelelli Automobili
+  year: 2026
+  month: 12
+  notes: "Technical report v1.0. Patent pending."
+  doi: 10.5281/zenodo.25064469
+  publisher:
+    name: Zenodo
